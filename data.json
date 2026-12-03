@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-03 00:48:42 (北京时间, 构建时点)",
+ "generatedAt": "2026-12-04 05:00:04 (北京时间, 构建时点)",
  "disclaimer": "基于基金2026年第3季度报告披露的持仓，按各市场收盘价与官方汇率中间价折算持仓数量；最新净值为按最新可得价格推算的估算值，非官方公布净值。估算未考虑报告日后申购赎回、调仓、费用及披露滞后影响。",
  "fx": {
   "usdcny0": 6.7351,
-  "usdcnyLast": 6.7079,
-  "usdcnyLastDate": "2026-12-02",
+  "usdcnyLast": 6.7052,
+  "usdcnyLastDate": "2026-12-03",
   "jpycny0": 0.042727,
-  "jpycnyLast": 0.041683000000000005,
+  "jpycnyLast": 0.041668000000000004,
   "source": "中国外汇交易中心人民币汇率中间价 (chinamoney.com.cn)"
  },
  "funds": [
@@ -42,14 +42,14 @@
      "p0Cny": 365.177122,
      "qty": 993315.0000015609,
      "qtyDisp": "993315.00",
-     "prevClose": 44.27,
-     "dailyChgPct": 3.05,
-     "pLast": 45.62,
-     "fxLast": 6.7079,
+     "prevClose": 46.22,
+     "dailyChgPct": -0.58,
+     "pLast": 45.95,
+     "fxLast": 6.7052,
      "pLastSrc": "qt-intraday",
-     "chgPct": -16.2,
-     "valLast": 303968691.74984765,
-     "weightNowPct": 19.9
+     "chgPct": -15.63,
+     "valLast": 306044265.1615809,
+     "weightNowPct": 19.82
     },
     {
      "name": "ARK Innovation ETF",
@@ -64,14 +64,14 @@
      "p0Cny": 600.09741,
      "qty": 574120.0000013331,
      "qtyDisp": "574120.00",
-     "prevClose": 73.81,
-     "dailyChgPct": 0.65,
-     "pLast": 74.29,
-     "fxLast": 6.7079,
+     "prevClose": 74.79,
+     "dailyChgPct": -0.24,
+     "pLast": 74.61,
+     "fxLast": 6.7052,
      "pLastSrc": "qt-intraday",
-     "chgPct": -16.96,
-     "valLast": 286101157.02158433,
-     "weightNowPct": 18.73
+     "chgPct": -16.63,
+     "valLast": 287217866.9253069,
+     "weightNowPct": 18.6
     },
     {
      "name": "ARK Autonomous Technology & Robotics ETF",
@@ -86,14 +86,14 @@
      "p0Cny": 816.6308750000001,
      "qty": 246959.99999999997,
      "qtyDisp": "246960.00",
-     "prevClose": 105.9,
-     "dailyChgPct": -0.64,
-     "pLast": 105.22,
-     "fxLast": 6.7079,
+     "prevClose": 105.88,
+     "dailyChgPct": 0.89,
+     "pLast": 106.82,
+     "fxLast": 6.7052,
      "pLastSrc": "qt-intraday",
-     "chgPct": -13.57,
-     "valLast": 174305661.57647997,
-     "weightNowPct": 11.41
+     "chgPct": -12.29,
+     "valLast": 176884967.62943995,
+     "weightNowPct": 11.45
     },
     {
      "name": "Global X Artificial Intelligence & Technology ETF",
@@ -108,14 +108,14 @@
      "p0Cny": 438.859116,
      "qty": 395962.0000009297,
      "qtyDisp": "395962.00",
-     "prevClose": 57.46,
-     "dailyChgPct": -0.72,
-     "pLast": 57.05,
-     "fxLast": 6.7079,
+     "prevClose": 57.28,
+     "dailyChgPct": 1.12,
+     "pLast": 57.92,
+     "fxLast": 6.7052,
      "pLastSrc": "qt-intraday",
-     "chgPct": -12.8,
-     "valLast": 151528993.1639458,
-     "weightNowPct": 9.92
+     "chgPct": -11.51,
+     "valLast": 153777854.98736906,
+     "weightNowPct": 9.96
     },
     {
      "name": "Global X Robotics & Artificial Intelligence ETF",
@@ -130,14 +130,14 @@
      "p0Cny": 237.277573,
      "qty": 605733.9999849038,
      "qtyDisp": "605734.00",
-     "prevClose": 31.26,
-     "dailyChgPct": -0.61,
-     "pLast": 31.07,
-     "fxLast": 6.7079,
+     "prevClose": 31.17,
+     "dailyChgPct": 0.96,
+     "pLast": 31.47,
+     "fxLast": 6.7052,
      "pLastSrc": "qt-intraday",
-     "chgPct": -12.16,
-     "valLast": 126243720.27035575,
-     "weightNowPct": 8.27
+     "chgPct": -11.07,
+     "valLast": 127817532.8975105,
+     "weightNowPct": 8.28
     },
     {
      "name": "ARK Space & Defense Innovation ETF",
@@ -152,14 +152,14 @@
      "p0Cny": 214.84968999999998,
      "qty": 521220.99999306496,
      "qtyDisp": "521221.00",
-     "prevClose": 28.25,
-     "dailyChgPct": -0.65,
-     "pLast": 28.07,
-     "fxLast": 6.7079,
+     "prevClose": 28.26,
+     "dailyChgPct": 1.33,
+     "pLast": 28.64,
+     "fxLast": 6.7052,
      "pLastSrc": "qt-intraday",
-     "chgPct": -12.36,
-     "valLast": 98141094.5681072,
-     "weightNowPct": 6.43
+     "chgPct": -10.62,
+     "valLast": 100093679.6477562,
+     "weightNowPct": 6.48
     },
     {
      "name": "State Street Technology Select Sector SPDR ETF",
@@ -174,14 +174,14 @@
      "p0Cny": 1318.395825,
      "qty": 87158.99999910875,
      "qtyDisp": "87159.00",
-     "prevClose": 165.54,
-     "dailyChgPct": -1.11,
-     "pLast": 163.71,
-     "fxLast": 6.7079,
+     "prevClose": 164.07,
+     "dailyChgPct": 1.86,
+     "pLast": 167.13,
+     "fxLast": 6.7052,
      "pLastSrc": "qt-intraday",
-     "chgPct": -16.71,
-     "valLast": 95713682.78115228,
-     "weightNowPct": 6.27
+     "chgPct": -15,
+     "valLast": 97673868.38308522,
+     "weightNowPct": 6.33
     },
     {
      "name": "Invesco QQQ Trust Series 1",
@@ -196,14 +196,14 @@
      "p0Cny": 4982.424927,
      "qty": 19699.99999961866,
      "qtyDisp": "19700.00",
-     "prevClose": 670.01,
-     "dailyChgPct": -0.61,
-     "pLast": 665.92,
-     "fxLast": 6.7079,
+     "prevClose": 666.26,
+     "dailyChgPct": 0.89,
+     "pLast": 672.2,
+     "fxLast": 6.7052,
      "pLastSrc": "qt-intraday",
-     "chgPct": -10.35,
-     "valLast": 87998417.92789657,
-     "weightNowPct": 5.76
+     "chgPct": -9.54,
+     "valLast": 88792538.16628121,
+     "weightNowPct": 5.75
     },
     {
      "name": "VanEck Semiconductor ETF",
@@ -218,14 +218,14 @@
      "p0Cny": 4101.6759,
      "qty": 21235.000000853306,
      "qtyDisp": "21235.00",
-     "prevClose": 467.13,
-     "dailyChgPct": -2.34,
-     "pLast": 456.2,
-     "fxLast": 6.7079,
+     "prevClose": 455.42,
+     "dailyChgPct": 3.05,
+     "pLast": 469.31,
+     "fxLast": 6.7052,
      "pLastSrc": "qt-intraday",
-     "chgPct": -25.39,
-     "valLast": 64982157.41791124,
-     "weightNowPct": 4.26
+     "chgPct": -23.28,
+     "valLast": 66822667.74650519,
+     "weightNowPct": 4.33
     },
     {
      "name": "iShares Semiconductor ETF",
@@ -240,14 +240,14 @@
      "p0Cny": 3829.847264,
      "qty": 22000.000000522214,
      "qtyDisp": "22000.00",
-     "prevClose": 144.86,
-     "dailyChgPct": -2.38,
-     "pLast": 141.41,
-     "fxLast": 6.7079,
+     "prevClose": 141.16,
+     "dailyChgPct": 4.35,
+     "pLast": 147.31,
+     "fxLast": 6.7052,
      "pLastSrc": "qt-intraday",
-     "chgPct": -75.23,
-     "valLast": 20868411.058495354,
-     "weightNowPct": 1.37
+     "chgPct": -74.21,
+     "valLast": 21730346.26451581,
+     "weightNowPct": 1.41
     }
    ],
    "residual": {
@@ -572,17 +572,20 @@
     },
     {
      "date": "2026-12-02",
-     "estNavA": 2.0611,
-     "estNavC": 2.0422,
+     "estNavA": 2.0781,
+     "estNavC": 2.059,
+     "officialA": 2.1332,
+     "officialC": 2.1125
+    },
+    {
+     "date": "2026-12-03",
+     "estNavA": 2.0781,
+     "estNavC": 2.059,
      "officialA": null,
      "officialC": null
     }
    ],
    "hist5": [
-    {
-     "date": "2026-11-25",
-     "chgPct": -0.61
-    },
     {
      "date": "2026-11-26",
      "chgPct": 0
@@ -598,25 +601,29 @@
     {
      "date": "2026-12-01",
      "chgPct": 2.11
+    },
+    {
+     "date": "2026-12-02",
+     "chgPct": 0.82
     }
    ],
    "live": {
-    "estNavA": 2.0662,
-    "estNavC": 2.0472,
-    "chgSinceReportA": -17.01,
-    "chgSinceReportC": -17.01,
-    "estTotalAssetsCny": 1527170868.2657757,
-    "fundDailyChgPct": 0.23,
-    "estNavAPrev": 2.0614,
+    "estNavA": 2.0892,
+    "estNavC": 2.07,
+    "chgSinceReportA": -16.09,
+    "chgSinceReportC": -16.09,
+    "estTotalAssetsCny": 1544174468.5393507,
+    "fundDailyChgPct": 0.57,
+    "estNavAPrev": 2.0774,
     "officialLatestA": {
-     "date": "2026-12-01",
-     "navA": 2.1193
+     "date": "2026-12-02",
+     "navA": 2.1332
     },
     "officialLatestC": {
-     "date": "2026-12-01",
-     "navC": 2.0987
+     "date": "2026-12-02",
+     "navC": 2.1125
     },
-    "usQuoteTime": "2026-12-02 11:48:00",
+    "usQuoteTime": "2026-12-03 15:59:40",
     "cnQuoteTime": null
    },
    "warnings": []
@@ -653,14 +660,14 @@
      "p0Cny": 669.4689400000001,
      "qty": 255648.99999692288,
      "qtyDisp": "255649.00",
-     "prevClose": 77.82,
-     "dailyChgPct": -2.4,
-     "pLast": 75.95,
-     "fxLast": 6.7079,
+     "prevClose": 75.81,
+     "dailyChgPct": 3.92,
+     "pLast": 78.78,
+     "fxLast": 6.7052,
      "pLastSrc": "qt-intraday",
-     "chgPct": -23.9,
-     "valLast": 130244219.06167734,
-     "weightNowPct": 19.75
+     "chgPct": -21.1,
+     "valLast": 135042917.21911857,
+     "weightNowPct": 20.08
     },
     {
      "name": "VanEck Semiconductor ETF",
@@ -675,14 +682,14 @@
      "p0Cny": 4101.6759,
      "qty": 41867.00000114587,
      "qtyDisp": "41867.00",
-     "prevClose": 467.13,
-     "dailyChgPct": -2.34,
-     "pLast": 456.2,
-     "fxLast": 6.7079,
+     "prevClose": 455.42,
+     "dailyChgPct": 3.05,
+     "pLast": 469.31,
+     "fxLast": 6.7052,
      "pLastSrc": "qt-intraday",
-     "chgPct": -25.39,
-     "valLast": 128119048.01416653,
-     "weightNowPct": 19.43
+     "chgPct": -23.28,
+     "valLast": 131747804.59180982,
+     "weightNowPct": 19.59
     },
     {
      "name": "Invesco Dynamic Semiconductors ETF",
@@ -697,14 +704,14 @@
      "p0Cny": 1026.900697,
      "qty": 170428.00000163988,
      "qtyDisp": "170428.00",
-     "prevClose": 110.6,
-     "dailyChgPct": -2.25,
-     "pLast": 108.11,
-     "fxLast": 6.7079,
+     "prevClose": 107.99,
+     "dailyChgPct": 4.95,
+     "pLast": 113.34,
+     "fxLast": 6.7052,
      "pLastSrc": "qt-intraday",
-     "chgPct": -29.38,
-     "valLast": 123592863.50872125,
-     "weightNowPct": 18.74
+     "chgPct": -25.99,
+     "valLast": 129519718.59475026,
+     "weightNowPct": 19.26
     },
     {
      "name": "景顺长城中证芯片产业ETF",
@@ -719,14 +726,14 @@
      "p0Cny": 1.047,
      "qty": 59970100.00000001,
      "qtyDisp": "59,970,100",
-     "prevClose": 0.934,
-     "dailyChgPct": 1.93,
-     "pLast": 0.952,
+     "prevClose": 0.952,
+     "dailyChgPct": -1.68,
+     "pLast": 0.936,
      "fxLast": 1,
      "pLastSrc": "qt-close",
-     "chgPct": -9.07,
-     "valLast": 57091535.2,
-     "weightNowPct": 8.66
+     "chgPct": -10.6,
+     "valLast": 56132013.60000001,
+     "weightNowPct": 8.35
     },
     {
      "name": "国泰CES半导体芯片行业ETF",
@@ -741,14 +748,14 @@
      "p0Cny": 1.012,
      "qty": 61538100,
      "qtyDisp": "61,538,100",
-     "prevClose": 0.897,
-     "dailyChgPct": 2.01,
-     "pLast": 0.915,
+     "prevClose": 0.915,
+     "dailyChgPct": -1.75,
+     "pLast": 0.899,
      "fxLast": 1,
      "pLastSrc": "qt-close",
-     "chgPct": -9.58,
-     "valLast": 56307361.5,
-     "weightNowPct": 8.54
+     "chgPct": -11.17,
+     "valLast": 55322751.9,
+     "weightNowPct": 8.23
     },
     {
      "name": "华夏国证半导体芯片ETF",
@@ -763,14 +770,14 @@
      "p0Cny": 1.053,
      "qty": 59474500,
      "qtyDisp": "59,474,500",
-     "prevClose": 0.916,
-     "dailyChgPct": 1.97,
-     "pLast": 0.934,
+     "prevClose": 0.934,
+     "dailyChgPct": -1.82,
+     "pLast": 0.917,
      "fxLast": 1,
      "pLastSrc": "qt-close",
-     "chgPct": -11.3,
-     "valLast": 55549183,
-     "weightNowPct": 8.42
+     "chgPct": -12.92,
+     "valLast": 54538116.5,
+     "weightNowPct": 8.11
     },
     {
      "name": "iShares Semiconductor ETF",
@@ -785,14 +792,14 @@
      "p0Cny": 3829.847264,
      "qty": 44558.000000179636,
      "qtyDisp": "44558.00",
-     "prevClose": 144.86,
-     "dailyChgPct": -2.38,
-     "pLast": 141.41,
-     "fxLast": 6.7079,
+     "prevClose": 141.16,
+     "dailyChgPct": 4.35,
+     "pLast": 147.31,
+     "fxLast": 6.7052,
      "pLastSrc": "qt-intraday",
-     "chgPct": -75.23,
-     "valLast": 42266120.9057324,
-     "weightNowPct": 6.41
+     "chgPct": -74.21,
+     "valLast": 44011853.12887343,
+     "weightNowPct": 6.54
     },
     {
      "name": "Global X Japan Semiconductor ETF",
@@ -807,14 +814,14 @@
      "p0Cny": 177.274323,
      "qty": 54905.77899428785,
      "qtyDisp": "54905.78",
-     "prevClose": 2965,
-     "dailyChgPct": 0.67,
-     "pLast": 2985,
-     "fxLast": 0.041921,
+     "prevClose": 2985,
+     "dailyChgPct": 1.57,
+     "pLast": 3032,
+     "fxLast": 0.041683000000000005,
      "pLastSrc": "eod-carry",
-     "chgPct": -29.41,
-     "valLast": 6870589.906240329,
-     "weightNowPct": 1.04
+     "chgPct": -28.71,
+     "valLast": 6939149.160202907,
+     "weightNowPct": 1.03
     }
    ],
    "residual": {
@@ -1139,17 +1146,20 @@
     },
     {
      "date": "2026-12-02",
-     "estNavA": 2.2001,
-     "estNavC": 2.1683,
+     "estNavA": 2.165,
+     "estNavC": 2.1337,
+     "officialA": 2.4481,
+     "officialC": 2.411
+    },
+    {
+     "date": "2026-12-03",
+     "estNavA": 2.1553,
+     "estNavC": 2.1241,
      "officialA": null,
      "officialC": null
     }
    ],
    "hist5": [
-    {
-     "date": "2026-11-25",
-     "chgPct": -2.03
-    },
     {
      "date": "2026-11-26",
      "chgPct": -0.37
@@ -1165,26 +1175,30 @@
     {
      "date": "2026-12-01",
      "chgPct": 2.8
+    },
+    {
+     "date": "2026-12-02",
+     "chgPct": -1.11
     }
    ],
    "live": {
-    "estNavA": 2.167,
-    "estNavC": 2.1356,
-    "chgSinceReportA": -30.25,
-    "chgSinceReportC": -30.25,
-    "estTotalAssetsCny": 659370408.3165379,
-    "fundDailyChgPct": -1.03,
-    "estNavAPrev": 2.1895,
+    "estNavA": 2.2104,
+    "estNavC": 2.1784,
+    "chgSinceReportA": -28.85,
+    "chgSinceReportC": -28.85,
+    "estTotalAssetsCny": 672583811.9147549,
+    "fundDailyChgPct": 2.14,
+    "estNavAPrev": 2.1641,
     "officialLatestA": {
-     "date": "2026-12-01",
-     "navA": 2.4833
+     "date": "2026-12-02",
+     "navA": 2.4481
     },
     "officialLatestC": {
-     "date": "2026-12-01",
-     "navC": 2.4458
+     "date": "2026-12-02",
+     "navC": 2.411
     },
-    "usQuoteTime": "2026-12-02 11:48:00",
-    "cnQuoteTime": "20261202161500"
+    "usQuoteTime": "2026-12-03 15:59:40",
+    "cnQuoteTime": "20261203161443"
    },
    "warnings": []
   }
@@ -1194,7 +1208,7 @@
    "key": "sp_it",
    "label": "标普信息科技",
    "code": "S5INFT",
-   "chgPct": -1.2,
+   "chgPct": 1.04,
    "price": null,
    "rtCode": null,
    "viaEtf": false,
@@ -1202,43 +1216,39 @@
    "source": "cnbc-index",
    "hist": [
     {
-     "date": "2026-11-24",
-     "chgPct": -3.26
-    },
-    {
      "date": "2026-11-25",
-     "chgPct": -0.83
+     "chgPct": -0.98
     },
     {
      "date": "2026-11-27",
-     "chgPct": 2.8
+     "chgPct": 2.23
     },
     {
      "date": "2026-11-30",
-     "chgPct": 1.06
+     "chgPct": 0.91
     },
     {
      "date": "2026-12-01",
-     "chgPct": 2.28
+     "chgPct": 1.66
+    },
+    {
+     "date": "2026-12-02",
+     "chgPct": -0.93
     }
    ],
-   "histViaEtf": true
+   "histViaEtf": false
   },
   {
    "key": "ndx_tech",
    "label": "纳指科技",
    "code": "NDXTMC",
-   "chgPct": -1.32,
+   "chgPct": 0.76,
    "price": null,
    "rtCode": null,
    "viaEtf": false,
    "etfName": "QTEC",
    "source": "cnbc-index",
    "hist": [
-    {
-     "date": "2026-11-24",
-     "chgPct": -2.67
-    },
     {
      "date": "2026-11-25",
      "chgPct": -0.85
@@ -1254,6 +1264,10 @@
     {
      "date": "2026-12-01",
      "chgPct": 1.86
+    },
+    {
+     "date": "2026-12-02",
+     "chgPct": -1.17
     }
    ],
    "histViaEtf": false
@@ -1262,17 +1276,13 @@
    "key": "sp_bio",
    "label": "标普生物",
    "code": "SPSIBI",
-   "chgPct": 1.65,
-   "price": 12760.77,
+   "chgPct": 0.26,
+   "price": 12888.51,
    "rtCode": null,
    "viaEtf": false,
    "etfName": "XBI",
    "source": "tradingview-index",
    "hist": [
-    {
-     "date": "2026-11-24",
-     "chgPct": 6.75
-    },
     {
      "date": "2026-11-25",
      "chgPct": -0.04
@@ -1288,6 +1298,10 @@
     {
      "date": "2026-12-01",
      "chgPct": 0.01
+    },
+    {
+     "date": "2026-12-02",
+     "chgPct": 2.4
     }
    ],
    "histViaEtf": false
@@ -1296,17 +1310,13 @@
    "key": "nbi",
    "label": "纳指生物",
    "code": "NBI",
-   "chgPct": 2.78,
-   "price": 7674.54,
+   "chgPct": 0.25,
+   "price": 7716.19,
    "rtCode": "usNBI",
    "viaEtf": false,
    "etfName": null,
    "source": "tencent-index",
    "hist": [
-    {
-     "date": "2026-11-24",
-     "chgPct": 5.33
-    },
     {
      "date": "2026-11-25",
      "chgPct": -0.52
@@ -1322,6 +1332,10 @@
     {
      "date": "2026-12-01",
      "chgPct": -0.35
+    },
+    {
+     "date": "2026-12-02",
+     "chgPct": 3.08
     }
    ],
    "histViaEtf": false
@@ -1330,17 +1344,13 @@
    "key": "spx",
    "label": "标普500",
    "code": "SPX",
-   "chgPct": -0.01,
-   "price": 7403.28,
+   "chgPct": 0.08,
+   "price": 7407.5,
    "rtCode": "usINX",
    "viaEtf": false,
    "etfName": null,
    "source": "tencent-index",
    "hist": [
-    {
-     "date": "2026-11-24",
-     "chgPct": -0.5
-    },
     {
      "date": "2026-11-25",
      "chgPct": -0.25
@@ -1356,6 +1366,10 @@
     {
      "date": "2026-12-01",
      "chgPct": 0.81
+    },
+    {
+     "date": "2026-12-02",
+     "chgPct": -0.04
     }
    ],
    "histViaEtf": false
@@ -1364,17 +1378,13 @@
    "key": "ndx",
    "label": "纳指100",
    "code": "NDX",
-   "chgPct": -0.59,
-   "price": 27360.1,
+   "chgPct": 0.91,
+   "price": 27616.23,
    "rtCode": "usNDX",
    "viaEtf": false,
    "etfName": null,
    "source": "tencent-index",
    "hist": [
-    {
-     "date": "2026-11-24",
-     "chgPct": -1.99
-    },
     {
      "date": "2026-11-25",
      "chgPct": -0.64
@@ -1390,6 +1400,10 @@
     {
      "date": "2026-12-01",
      "chgPct": 1.69
+    },
+    {
+     "date": "2026-12-02",
+     "chgPct": -0.57
     }
    ],
    "histViaEtf": false
@@ -1421,7 +1435,7 @@
       "date": "2026-12-03",
       "items": [
        "美国 Nov. 2026 ISM 景气指数（23:00）：前值 51.4、预期 54.5，前值 54.5、前值 53.8、前值 73",
-       "美国 w/o Nov. 23, 2026失业金申请（21:30）：初请 预期 195，前值 189、续请 预期 1720，前值 1697。就业数据是美联储决策的关键输入",
+       "美国 w/o Nov. 23, 2026失业金申请（21:30）：初请 预期 195，前值 191、续请 预期 1720，前值 1686。就业数据是美联储决策的关键输入",
        "美国 Oct. 2026耐用品订单（23:00）：前值 2%"
       ]
      },
@@ -1469,7 +1483,7 @@
   "counts": {
    "events": 17,
    "otherEvents": 109,
-   "earnings": 143,
+   "earnings": 125,
    "keyEarnings": 13,
    "changes": 0
   },
